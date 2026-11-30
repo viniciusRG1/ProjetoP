@@ -58,4 +58,4 @@ print(f"JSONs lidos: {len(jsons)}")
 print(f"Tags únicas: {len(contagem)}\n")
 
 for tag, qtd in sorted(contagem.items()):
-    print(f"- {tag}: {qtd}")
+    print(f"{tag}")
