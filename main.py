@@ -205,11 +205,10 @@ names:
 
     return yaml_path
 
-
-def treinar(yaml_path):
+def treinar(caminhoYaml):
     modelo = YOLO("yolo11n.pt")
     modelo.train(
-        data=str(yaml_path),
+        data=str(caminhoYaml),
         epochs=400,
         patience=50,
         imgsz=640,
@@ -218,8 +217,9 @@ def treinar(yaml_path):
         name="treino_garrafas",
         exist_ok=False,
         device=0,
-        val=False,
+        val=True,
         plots=False,
+        amp=False,
     )
 
 
