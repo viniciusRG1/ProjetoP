@@ -2,6 +2,7 @@ import json
 import os
 import random
 import shutil
+import subprocess
 from pathlib import Path
 
 from ultralytics import YOLO
@@ -123,7 +124,6 @@ CLASSES = [
 SPLIT_TREINO = 0.8
 
 
-
 def converter_bbox(points, img_w, img_h):
     xs = [p[0] for p in points]
     ys = [p[1] for p in points]
@@ -205,6 +205,7 @@ names:
 
     return yaml_path
 
+
 def treinar(caminhoYaml):
     modelo = YOLO("yolo11n.pt")
     modelo.train(
@@ -223,6 +224,18 @@ def treinar(caminhoYaml):
     )
 
 
+def enviarParaGit():
+    comandos = [
+        ["git", "init"],
+        ["git", "add", "."],
+        ["git", "commit", "-m", "envio"],
+        ["git", "push"],
+    ]
+    for comando in comandos:
+        subprocess.run(comando, check=False)
+
+
 if __name__ == "__main__":
     caminho_yaml = preparar_dataset()
     treinar(caminho_yaml)
+    enviarParaGit()
