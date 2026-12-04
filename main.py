@@ -1,5 +1,4 @@
 import json
-import os
 import random
 import shutil
 import subprocess
@@ -117,11 +116,14 @@ def converter_bbox(points, img_w, img_h):
 
 
 def preparar_dataset():
+    if DATASET_DIR.exists():
+        shutil.rmtree(DATASET_DIR)
+
     for split in ["train", "val"]:
         (DATASET_DIR / "images" / split).mkdir(parents=True, exist_ok=True)
         (DATASET_DIR / "labels" / split).mkdir(parents=True, exist_ok=True)
 
-    json_files = list(ORIGEM_DIR.glob("*.json"))
+    json_files = list(ORIGEM_DIR.rglob("*.json"))
     random.seed(42)
     random.shuffle(json_files)
 
@@ -129,16 +131,20 @@ def preparar_dataset():
     treino_jsons = json_files[:split_idx]
     val_jsons = json_files[split_idx:]
 
+    total_caixas = 0
+    ignoradas = set()
+
     for split, arquivos in [("train", treino_jsons), ("val", val_jsons)]:
         for jf in arquivos:
             with open(jf, "r", encoding="utf-8") as f:
                 data = json.load(f)
 
+            pasta_atual = jf.parent
             img_nome = data.get("imagePath", jf.stem + ".jpg")
-            img_path = ORIGEM_DIR / Path(img_nome).name
+            img_path = pasta_atual / Path(img_nome).name
             if not img_path.exists():
                 for ext in [".jpg", ".png", ".jpeg", ".JPG", ".PNG"]:
-                    temp_p = ORIGEM_DIR / (jf.stem + ext)
+                    temp_p = pasta_atual / (jf.stem + ext)
                     if temp_p.exists():
                         img_path = temp_p
                         break
@@ -153,15 +159,24 @@ def preparar_dataset():
             for shape in data["shapes"]:
                 label = shape["label"]
                 if label not in CLASSES:
+                    ignoradas.add(label)
                     continue
                 cls_id = CLASSES.index(label)
                 xc, yc, w, h = converter_bbox(shape["points"], img_w, img_h)
                 linhas.append(f"{cls_id} {xc:.6f} {yc:.6f} {w:.6f} {h:.6f}\n")
 
-            shutil.copy2(img_path, DATASET_DIR / "images" / split / img_path.name)
-            txt_path = DATASET_DIR / "labels" / split / f"{jf.stem}.txt"
+            total_caixas += len(linhas)
+            nome_unico = f"{jf.parent.name}_{img_path.name}" if pasta_atual != ORIGEM_DIR else img_path.name
+            stem_unico = Path(nome_unico).stem
+
+            shutil.copy2(img_path, DATASET_DIR / "images" / split / nome_unico)
+            txt_path = DATASET_DIR / "labels" / split / f"{stem_unico}.txt"
             with open(txt_path, "w", encoding="utf-8") as f:
                 f.writelines(linhas)
+
+    print(f"Total de caixas válidas geradas: {total_caixas}")
+    if ignoradas:
+        print(f"Tags ignoradas (fora de CLASSES): {ignoradas}")
 
     yaml_conteudo = f"""path: {DATASET_DIR.resolve()}
 train: images/train
@@ -178,6 +193,7 @@ names:
 
     return yaml_path
 
+
 def treinar(yaml_path):
     modelo = YOLO("yolo11n.pt")
     modelo.train(
@@ -186,13 +202,6 @@ def treinar(yaml_path):
         patience=50,
         imgsz=640,
         batch=8,
-        degrees=25.0,
-        perspective = 0.0005,
-        shear = 5.0,
-        hsv_v=0.4,
-        hsv_s=0.7,
-        scale=0.5,
-        fliplr=0.5,
         workers=0,
         name="treino_garrafas",
         exist_ok=False,
