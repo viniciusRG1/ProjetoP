@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.9768,
-      "label": "GuaranaAdv2L",
+      "label": "GuaranaAdvGarrafa2L",
       "points": [
         [
           12.720855712890625,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9483,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           170.0691375732422,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9426,
-      "label": "GuaranaAdv2L",
+      "label": "GuaranaAdvGarrafa2L",
       "points": [
         [
           0.0,
@@ -56,12 +62,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9374,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           197.52981567382812,
@@ -75,12 +84,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9314,
-      "label": "MineiroZeroLata",
+      "label": "GuaranaZeroMineiroLataPadrao",
       "points": [
         [
           258.0450134277344,
@@ -94,12 +106,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9184,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           225.4927520751953,
@@ -113,12 +128,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9125,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           141.28097534179688,
@@ -132,12 +150,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9046,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           312.5047607421875,
@@ -151,12 +172,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8982,
-      "label": "MineiroZeroLata",
+      "label": "GuaranaZeroMineiroLataPadrao",
       "points": [
         [
           237.72415161132812,
@@ -170,12 +194,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8933,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           151.20721435546875,
@@ -189,12 +216,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8621,
-      "label": "MineiroZeroLata",
+      "label": "GuaranaZeroMineiroLataPadrao",
       "points": [
         [
           237.943115234375,
@@ -208,12 +238,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.837,
-      "label": "FrutaMineiro2L",
+      "label": "FrutaMineiroGarrafa2L",
       "points": [
         [
           150.03585815429688,
@@ -227,12 +260,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8329,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           293.28192138671875,
@@ -246,12 +282,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8285,
-      "label": "MineiroZeroLata",
+      "label": "GuaranaZeroMineiroLataPadrao",
       "points": [
         [
           257.2361145019531,
@@ -265,12 +304,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8159,
-      "label": "GuaranaAdv2L",
+      "label": "GuaranaAdvGarrafa2L",
       "points": [
         [
           48.91033935546875,
@@ -284,12 +326,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8088,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           313.7270202636719,
@@ -303,12 +348,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8015,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           178.28855895996094,
@@ -322,12 +370,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7807,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           294.67333984375,
@@ -341,12 +392,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7378,
-      "label": "MineiroZeroLata",
+      "label": "GuaranaZeroMineiroLataPadrao",
       "points": [
         [
           145.3070068359375,
@@ -360,12 +414,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7078,
-      "label": "MineiroZero2L",
+      "label": "GuaranaZeroMineiroGarrafa2L",
       "points": [
         [
           234.19024658203125,
@@ -379,12 +436,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6648,
-      "label": "MineiroZero2L",
+      "label": "GuaranaZeroMineiroGarrafa2L",
       "points": [
         [
           208.35321044921875,
@@ -398,12 +458,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6327,
-      "label": "MineiroZeroLata",
+      "label": "GuaranaZeroMineiroLataPadrao",
       "points": [
         [
           271.82421875,
@@ -417,11 +480,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "Zap2L",
+      "label": "ColaZapGarrafa2L",
       "points": [
         [
           252.88583374023438,
@@ -475,11 +541,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "Zap2L",
+      "label": "ColaZapGarrafa2L",
       "points": [
         [
           270.8858337402344,
@@ -537,11 +606,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "Zap2L",
+      "label": "ColaZapGarrafa2L",
       "points": [
         [
           301.88580322265625,
@@ -595,11 +667,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "Zap2L",
+      "label": "ColaZapGarrafa2L",
       "points": [
         [
           284.88580322265625,
@@ -657,11 +732,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "Zap2L",
+      "label": "ColaZapGarrafa2L",
       "points": [
         [
           312.88580322265625,
@@ -723,11 +801,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroZero2L",
+      "label": "GuaranaZeroMineiroGarrafa2L",
       "points": [
         [
           258.8858337402344,
@@ -785,11 +866,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroZero2L",
+      "label": "GuaranaZeroMineiroGarrafa2L",
       "points": [
         [
           291.8858337402344,
@@ -863,11 +947,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaMineiro2L",
+      "label": "FrutaMineiroGarrafa2L",
       "points": [
         [
           197.88583374023438,
@@ -921,11 +1008,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaMineiro2L",
+      "label": "FrutaMineiroGarrafa2L",
       "points": [
         [
           227.88583374023438,
@@ -971,11 +1061,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "points": [
         [
           230.88583374023438,
@@ -1025,11 +1118,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           185.88583374023438,
@@ -1067,11 +1163,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           207.88580322265625,
@@ -1117,7 +1216,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     }
   ],

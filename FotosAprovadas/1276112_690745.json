@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.635,
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           66.46255493164062,
@@ -18,11 +18,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           283.88580322265625,
@@ -184,11 +187,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           439.0,
@@ -334,7 +340,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

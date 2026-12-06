@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "ZapLata",
+      "label": "ColaZapLataPadrao",
       "points": [
         [
           141.88583374023438,
@@ -97,11 +97,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "ZapLata",
+      "label": "ColaZapLataPadrao",
       "points": [
         [
           313.8858337402344,
@@ -287,7 +290,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

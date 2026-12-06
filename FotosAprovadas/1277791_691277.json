@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.992,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           73.39138816302517,
@@ -18,11 +18,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           302.8858337402344,
@@ -108,7 +111,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

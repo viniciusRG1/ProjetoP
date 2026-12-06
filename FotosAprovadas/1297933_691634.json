@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.913,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           173.10992431640625,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8941,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           273.9174499511719,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8786,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           145.39718627929688,
@@ -56,12 +62,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8047,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           306.50628662109375,
@@ -75,12 +84,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7983,
-      "label": "AguaGasAdv500ml",
+      "label": "AguaGasAdvGarrafa500ml",
       "points": [
         [
           316.2077331542969,
@@ -94,7 +106,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
@@ -113,12 +128,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "fardo": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6662,
-      "label": "águamineiro",
+      "label": "AguaMineiroGarrafa500ml",
       "points": [
         [
           368.2616882324219,
@@ -132,7 +150,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
@@ -151,12 +172,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "fardo": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6422,
-      "label": "AguaGasAdv500ml",
+      "label": "AguaGasAdvGarrafa500ml",
       "points": [
         [
           96.88752746582031,
@@ -170,12 +194,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6414,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           286.08648681640625,
@@ -189,12 +216,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6298,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           313.78070068359375,
@@ -208,12 +238,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6096,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           368.4557800292969,
@@ -227,11 +260,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           358.8858337402344,
@@ -325,7 +361,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     }
   ],

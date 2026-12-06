@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.7735,
-      "label": "águamineiro",
+      "label": "AguaMineiroGarrafa500ml",
       "points": [
         [
           134.17364501953125,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7501,
-      "label": "águamineiro",
+      "label": "AguaMineiroGarrafa500ml",
       "points": [
         [
           224.0507667178199,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6815,
-      "label": "águamineiro",
+      "label": "AguaMineiroGarrafa500ml",
       "points": [
         [
           0.0,
@@ -56,11 +62,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           408.49816849816847,
@@ -74,7 +83,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     }
   ],

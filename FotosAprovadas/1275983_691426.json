@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.6098,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           334.6854553222656,
@@ -18,11 +18,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           305.89105224609375,
@@ -92,11 +95,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           204.88583374023438,
@@ -203,14 +209,17 @@
           362.4947509765625
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           210.8858642578125,
@@ -225,14 +234,17 @@
           503.0
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           218.0,
@@ -302,11 +314,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           308.8858337402344,
@@ -372,11 +387,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           399.8858337402344,
@@ -450,11 +468,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           411.8805847167969,
@@ -532,11 +553,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           426.0052795410156,
@@ -586,11 +610,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           478.88055419921875,
@@ -656,7 +683,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

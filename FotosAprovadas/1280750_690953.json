@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.8776,
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           0.0,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7716,
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           125.88180541992188,
@@ -37,11 +40,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           310.8858337402344,
@@ -640,14 +646,17 @@
           390.6089782714844
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           398.8858337402344,
@@ -666,10 +675,13 @@
           98.0
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     }
   ],

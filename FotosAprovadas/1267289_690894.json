@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "GuaranaAdv2L",
+      "label": "GuaranaAdvGarrafa2L",
       "points": [
         [
           196.88583374023438,
@@ -245,11 +245,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv2L",
+      "label": "FrutaAdvGarrafa2L",
       "points": [
         [
           288.88580322265625,
@@ -343,11 +346,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv2L",
+      "label": "FrutaAdvGarrafa2L",
       "points": [
         [
           378.8858337402344,
@@ -493,11 +499,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv2L",
+      "label": "FrutaAdvGarrafa2L",
       "points": [
         [
           478.8805847167969,
@@ -692,14 +701,17 @@
           133.00526428222656
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv2L",
+      "label": "FrutaAdvGarrafa2L",
       "points": [
         [
           445.8858337402344,
@@ -738,14 +750,17 @@
           475.3858337402344
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv2L",
+      "label": "FrutaAdvGarrafa2L",
       "points": [
         [
           478.8858337402344,
@@ -760,10 +775,13 @@
           471.11944580078125
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "2L": true
+      },
       "mask": null
     }
   ],

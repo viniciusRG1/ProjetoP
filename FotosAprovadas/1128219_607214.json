@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.9642,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           59.39541244506836,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9437,
-      "label": "aguaAdv500ml",
+      "label": "AguaAdvGarrafa500ml",
       "points": [
         [
           0.165374755859375,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9343,
-      "label": "águamineiro",
+      "label": "AguaMineiroGarrafa500ml",
       "points": [
         [
           242.77932739257812,
@@ -56,12 +62,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8962,
-      "label": "águamineiro",
+      "label": "AguaMineiroGarrafa500ml",
       "points": [
         [
           293.967529296875,
@@ -75,12 +84,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8631,
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           186.053955078125,
@@ -94,11 +106,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
           152.88583374023438,
@@ -200,7 +215,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     }
   ],

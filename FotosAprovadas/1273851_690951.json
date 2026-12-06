@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.9957,
-      "label": "ColaAdvLata",
+      "label": "ColaAdvLataPadrao",
       "points": [
         [
           156.56768798828125,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9919,
-      "label": "ColaAdvLata",
+      "label": "ColaAdvLataPadrao",
       "points": [
         [
           250.0732600732601,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9916,
-      "label": "ColaAdvLata",
+      "label": "ColaAdvLataPadrao",
       "points": [
         [
           145.458740234375,
@@ -56,12 +62,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9826,
-      "label": "ColaAdvLata",
+      "label": "ColaAdvLataPadrao",
       "points": [
         [
           256.5411376953125,
@@ -75,7 +84,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

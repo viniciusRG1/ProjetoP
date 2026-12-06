@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.8821,
-      "label": "AguaTonicaAdvLata",
+      "label": "TonicaAdvLataPadrao",
       "points": [
         [
           123.51785278320312,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6995,
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           21.821941375732422,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6328,
-      "label": "AguaTonicaAdvLata",
+      "label": "TonicaAdvLataPadrao",
       "points": [
         [
           129.31634521484375,
@@ -56,11 +62,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           110.89106750488281,
@@ -174,7 +183,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

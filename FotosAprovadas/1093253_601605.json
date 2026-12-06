@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.9048,
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           108.90968322753906,
@@ -18,12 +18,16 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8803,
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           102.2506332397461,
@@ -37,12 +41,16 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8364,
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           201.73245239257812,
@@ -56,12 +64,16 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8036,
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           206.538818359375,
@@ -75,12 +87,16 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7364,
-      "label": "FardoGuaranaMineiroLata",
+      "label": "GuaranaMineiroFardoLataPadrao",
       "points": [
         [
           440.3986524644789,
@@ -94,12 +110,16 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7258,
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           206.7433624267578,
@@ -113,12 +133,16 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6075,
-      "label": "FardoGuaranaMineiro600ml",
+      "label": "GuaranaMineiroFardoGarrafa600ml",
       "points": [
         [
           13.476159818879836,
@@ -132,11 +156,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroZeroLata",
+      "label": "GuaranaZeroMineiroFardoLataPadrao",
       "points": [
         [
           355.8858642578125,
@@ -246,11 +274,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBabyZero",
+      "label": "GuaranaZeroMineiroFardoGarrafaBaby",
       "points": [
         [
           348.8858337402344,
@@ -360,11 +392,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBabyZero",
+      "label": "GuaranaZeroMineiroFardoGarrafaBaby",
       "points": [
         [
           358.8858337402344,
@@ -446,11 +482,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroLata",
+      "label": "GuaranaMineiroFardoLataPadrao",
       "points": [
         [
           487.8858337402344,
@@ -548,11 +588,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroLata",
+      "label": "GuaranaMineiroFardoLataPadrao",
       "points": [
         [
           503.0,
@@ -678,11 +722,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiro600ml",
+      "label": "GuaranaMineiroFardoGarrafa600ml",
       "points": [
         [
           51.89106750488281,
@@ -780,11 +828,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           92.8858642578125,
@@ -807,14 +859,18 @@
           260.9947509765625
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "points": [
         [
           142.8858642578125,
@@ -908,7 +964,11 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     }
   ],

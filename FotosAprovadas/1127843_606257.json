@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.9553,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           196.85610961914062,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9499,
-      "label": "FrutaMiniPetAdv",
+      "label": "FrutaAdvGarrafaMiniPet",
       "points": [
         [
           48.16627502441406,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9481,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           260.88519287109375,
@@ -56,12 +62,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.947,
-      "label": "FrutaMiniPetAdv",
+      "label": "FrutaAdvGarrafaMiniPet",
       "points": [
         [
           115.17176818847656,
@@ -75,12 +84,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9463,
-      "label": "FrutaMiniPetAdv",
+      "label": "FrutaAdvGarrafaMiniPet",
       "points": [
         [
           82.12922668457031,
@@ -94,12 +106,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9375,
-      "label": "GuaranaMineiro2L",
+      "label": "GuaranaMineiroGarrafa2L",
       "points": [
         [
           229.28076171875,
@@ -113,12 +128,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9358,
-      "label": "FrutaMiniPetAdv",
+      "label": "FrutaAdvGarrafaMiniPet",
       "points": [
         [
           141.62445068359375,
@@ -132,12 +150,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9249,
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "points": [
         [
           48.60391616821289,
@@ -151,12 +172,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9223,
-      "label": "AguaTonicaAdvLata",
+      "label": "TonicaAdvLataPadrao",
       "points": [
         [
           347.0174560546875,
@@ -170,12 +194,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.9108,
-      "label": "FrutaMiniPetAdv",
+      "label": "FrutaAdvGarrafaMiniPet",
       "points": [
         [
           21.329303741455078,
@@ -189,12 +216,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.8091,
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "points": [
         [
           10.135196685791016,
@@ -208,12 +238,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7576,
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           106.8006591796875,
@@ -227,12 +260,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7538,
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           416.610107421875,
@@ -246,12 +282,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7423,
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           372.8826904296875,
@@ -265,12 +304,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7193,
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           174.30084228515625,
@@ -284,12 +326,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7145,
-      "label": "GuaranaAdv2L",
+      "label": "GuaranaAdvGarrafa2L",
       "points": [
         [
           160.50396728515625,
@@ -303,12 +348,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6882,
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "points": [
         [
           170.20367431640625,
@@ -322,12 +370,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.683,
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           83.9744873046875,
@@ -341,12 +392,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6615,
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "points": [
         [
           0.12462615966796875,
@@ -360,12 +414,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6493,
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           192.91427612304688,
@@ -379,12 +436,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6006,
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           151.50653076171875,
@@ -398,11 +458,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           221.8910675048828,
@@ -468,11 +531,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           255.8910675048828,
@@ -538,11 +604,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           292.89105224609375,
@@ -596,11 +665,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           52.88582992553711,
@@ -658,11 +730,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           94.0,
@@ -720,11 +795,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           204.88583374023438,
@@ -774,11 +852,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           236.88583374023438,
@@ -840,11 +921,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaLataAdv",
+      "label": "GuaranaAdvLataPadrao",
       "points": [
         [
           134.88583374023438,
@@ -898,11 +982,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           72.88583374023438,
@@ -952,11 +1039,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           280.8858337402344,
@@ -1002,11 +1092,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           258.88580322265625,
@@ -1052,11 +1145,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           229.88583374023438,
@@ -1106,11 +1202,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "miniPetColaAdv",
+      "label": "ColaAdvGarrafaMiniPet",
       "points": [
         [
           141.8910675048828,
@@ -1156,11 +1255,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "points": [
         [
           130.88580322265625,
@@ -1214,11 +1316,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "points": [
         [
           99.88583374023438,
@@ -1276,11 +1381,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "points": [
         [
           108.88583374023438,
@@ -1354,11 +1462,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "points": [
         [
           159.88583374023438,
@@ -1416,11 +1527,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "points": [
         [
           213.88580322265625,
@@ -1474,11 +1588,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "AguaTonicaAdvLata",
+      "label": "TonicaAdvLataPadrao",
       "points": [
         [
           281.89105224609375,
@@ -1528,11 +1645,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           360.8858337402344,
@@ -1582,11 +1702,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           401.88580322265625,
@@ -1632,11 +1755,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           432.8858337402344,
@@ -1686,11 +1812,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           465.8858337402344,
@@ -1744,11 +1873,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           407.0,
@@ -1798,11 +1930,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           451.8805847167969,
@@ -1844,11 +1979,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           446.8858337402344,
@@ -1894,11 +2032,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           333.8858642578125,
@@ -1944,11 +2085,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "AguaTonicaAdvLata",
+      "label": "TonicaAdvLataPadrao",
       "points": [
         [
           338.8858337402344,
@@ -1986,11 +2130,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           426.8858642578125,
@@ -2056,11 +2203,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "points": [
         [
           453.8858337402344,
@@ -2118,7 +2268,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],

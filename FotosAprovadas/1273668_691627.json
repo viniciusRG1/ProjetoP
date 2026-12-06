@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.8687,
-      "label": "ColaAdv600ml",
+      "label": "ColaAdvGarrafa600ml",
       "points": [
         [
           0.063934326171875,
@@ -18,12 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7575,
-      "label": "ColaAdv600ml",
+      "label": "ColaAdvGarrafa600ml",
       "points": [
         [
           81.78172302246094,
@@ -37,12 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.7276,
-      "label": "ColaAdv600ml",
+      "label": "ColaAdvGarrafa600ml",
       "points": [
         [
           319.9510192871094,
@@ -56,12 +62,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
       "confidence": 0.656,
-      "label": "Zap2L",
+      "label": "ColaZapGarrafa2L",
       "points": [
         [
           362.599609375,
@@ -75,12 +84,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6432,
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "points": [
         [
           209.01724243164062,
@@ -94,12 +106,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
       "confidence": 0.6294,
-      "label": "ColaAdv600ml",
+      "label": "ColaAdvGarrafa600ml",
       "points": [
         [
           208.4422149658203,
@@ -113,7 +128,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "600ml": true
+      },
       "mask": null
     }
   ],

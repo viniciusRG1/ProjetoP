@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "AguaAdv1,5L",
+      "label": "AguaAdvGarrafa1.5L",
       "points": [
         [
           37.61904761904765,
@@ -17,11 +17,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "1.5L": true
+      },
       "mask": null
     },
     {
-      "label": "AguaAdv1,5L",
+      "label": "AguaAdvGarrafa1.5L",
       "points": [
         [
           158.49816849816852,
@@ -35,11 +38,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "1.5L": true
+      },
       "mask": null
     },
     {
-      "label": "AguaAdv1,5L",
+      "label": "AguaAdvGarrafa1.5L",
       "points": [
         [
           294.029304029304,
@@ -53,11 +59,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "1.5L": true
+      },
       "mask": null
     },
     {
-      "label": "AguaAdv1,5L",
+      "label": "AguaAdvGarrafa1.5L",
       "points": [
         [
           402.0879120879121,
@@ -71,7 +80,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "1.5L": true
+      },
       "mask": null
     }
   ],

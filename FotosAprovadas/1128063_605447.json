@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.9681,
       "points": [
         [
@@ -18,11 +18,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiro600ml",
+      "label": "GuaranaMineiroFardoGarrafa600ml",
       "confidence": 0.9573,
       "points": [
         [
@@ -37,11 +40,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "confidence": 0.9486,
       "points": [
         [
@@ -56,11 +63,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.9273,
       "points": [
         [
@@ -75,11 +86,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.9233,
       "points": [
         [
@@ -94,11 +108,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.9085,
       "points": [
         [
@@ -113,11 +130,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.9026,
       "points": [
         [
@@ -132,11 +152,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.8967,
       "points": [
         [
@@ -151,11 +174,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.8936,
       "points": [
         [
@@ -170,11 +196,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.8932,
       "points": [
         [
@@ -189,11 +218,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8856,
       "points": [
         [
@@ -208,11 +240,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.8796,
       "points": [
         [
@@ -227,11 +262,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8638,
       "points": [
         [
@@ -246,11 +284,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8625,
       "points": [
         [
@@ -265,11 +306,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.8621,
       "points": [
         [
@@ -284,11 +328,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.86,
       "points": [
         [
@@ -303,11 +350,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8598,
       "points": [
         [
@@ -322,11 +372,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8569,
       "points": [
         [
@@ -341,11 +394,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8536,
       "points": [
         [
@@ -360,11 +416,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "confidence": 0.8499,
       "points": [
         [
@@ -379,11 +438,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiro600ml",
+      "label": "GuaranaMineiroFardoGarrafa600ml",
       "confidence": 0.8435,
       "points": [
         [
@@ -398,11 +461,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMineiro600ml",
+      "label": "GuaranaMineiroGarrafa600ml",
       "confidence": 0.8409,
       "points": [
         [
@@ -417,11 +484,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "600ml": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.84,
       "points": [
         [
@@ -436,11 +506,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8395,
       "points": [
         [
@@ -455,11 +528,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.8374,
       "points": [
         [
@@ -474,11 +550,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8358,
       "points": [
         [
@@ -493,11 +572,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8337,
       "points": [
         [
@@ -512,11 +594,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8334,
       "points": [
         [
@@ -531,11 +616,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8318,
       "points": [
         [
@@ -550,11 +638,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.827,
       "points": [
         [
@@ -569,11 +660,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8241,
       "points": [
         [
@@ -588,11 +682,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.8205,
       "points": [
         [
@@ -607,11 +704,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8183,
       "points": [
         [
@@ -626,11 +726,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "FardoGuaranaMineiroBaby",
+      "label": "GuaranaMineiroFardoGarrafaBaby",
       "confidence": 0.8174,
       "points": [
         [
@@ -645,11 +748,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "fardo": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.8155,
       "points": [
         [
@@ -664,11 +771,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.815,
       "points": [
         [
@@ -683,11 +793,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.8113,
       "points": [
         [
@@ -702,11 +815,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.8102,
       "points": [
         [
@@ -721,11 +837,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.8025,
       "points": [
         [
@@ -740,7 +859,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
@@ -759,11 +881,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "fardo": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.7995,
       "points": [
         [
@@ -778,11 +903,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.7971,
       "points": [
         [
@@ -797,11 +925,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.7907,
       "points": [
         [
@@ -816,11 +947,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.7879,
       "points": [
         [
@@ -835,11 +969,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.7784,
       "points": [
         [
@@ -854,11 +991,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.7724,
       "points": [
         [
@@ -873,11 +1013,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.772,
       "points": [
         [
@@ -892,11 +1035,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.7716,
       "points": [
         [
@@ -911,11 +1057,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.7639,
       "points": [
         [
@@ -930,11 +1079,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.7622,
       "points": [
         [
@@ -949,11 +1101,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "FardoFrutaAdv2L",
+      "label": "FrutaAdvFardoGarrafa2L",
       "confidence": 0.7611,
       "points": [
         [
@@ -968,11 +1123,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "fardo": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.7592,
       "points": [
         [
@@ -987,11 +1146,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "mineirobaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "confidence": 0.7582,
       "points": [
         [
@@ -1006,11 +1168,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.7573,
       "points": [
         [
@@ -1025,11 +1190,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.7556,
       "points": [
         [
@@ -1044,11 +1212,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.7531,
       "points": [
         [
@@ -1063,7 +1234,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
@@ -1082,11 +1256,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "fardo": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdvLata",
+      "label": "FrutaAdvLataPadrao",
       "confidence": 0.7413,
       "points": [
         [
@@ -1101,11 +1278,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.7399,
       "points": [
         [
@@ -1120,11 +1300,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.7209,
       "points": [
         [
@@ -1139,11 +1322,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6995,
       "points": [
         [
@@ -1158,11 +1344,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6925,
       "points": [
         [
@@ -1177,11 +1366,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "confidence": 0.6878,
       "points": [
         [
@@ -1196,11 +1388,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6877,
       "points": [
         [
@@ -1215,11 +1410,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "FrutaAdv1L",
+      "label": "FrutaAdvGarrafa1L",
       "confidence": 0.6558,
       "points": [
         [
@@ -1234,11 +1432,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "fruta": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6542,
       "points": [
         [
@@ -1253,11 +1454,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaAdv1L",
+      "label": "GuaranaAdvGarrafa1L",
       "confidence": 0.6454,
       "points": [
         [
@@ -1272,11 +1476,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "1L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6365,
       "points": [
         [
@@ -1291,11 +1498,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6353,
       "points": [
         [
@@ -1310,11 +1520,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "confidence": 0.6336,
       "points": [
         [
@@ -1329,11 +1542,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaMiniPetAdv",
+      "label": "GuaranaAdvGarrafaMiniPet",
       "confidence": 0.6294,
       "points": [
         [
@@ -1348,11 +1564,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "MiniPet": true
+      },
       "mask": null
     },
     {
-      "label": "ColaAdv2L",
+      "label": "ColaAdvGarrafa2L",
       "confidence": 0.6004,
       "points": [
         [
@@ -1367,7 +1586,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "cola": true,
+        "2L": true
+      },
       "mask": null
     }
   ],

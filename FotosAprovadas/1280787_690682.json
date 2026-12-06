@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "aguaGasMineiro500ml",
+      "label": "AguaGasMineiroGarrafa500ml",
       "confidence": 0.7322,
       "points": [
         [
@@ -18,7 +18,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "500ml": true
+      },
       "mask": null
     }
   ],

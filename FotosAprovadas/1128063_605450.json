@@ -3,7 +3,7 @@
   "flags": {},
   "shapes": [
     {
-      "label": "FardoAguaGasMineiro500ml",
+      "label": "AguaGasMineiroFardoGarrafa500ml",
       "confidence": 0.6726,
       "points": [
         [
@@ -18,11 +18,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "fardo": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "FardoAguaGasMineiro500ml",
+      "label": "AguaGasMineiroFardoGarrafa500ml",
       "confidence": 0.6197,
       "points": [
         [
@@ -37,11 +41,15 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "fardo": true,
+        "500ml": true
+      },
       "mask": null
     },
     {
-      "label": "FardoAguaGasMineiro500ml",
+      "label": "AguaGasMineiroFardoGarrafa500ml",
       "confidence": 0.6109,
       "points": [
         [
@@ -56,7 +64,11 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "agua": true,
+        "fardo": true,
+        "500ml": true
+      },
       "mask": null
     }
   ],

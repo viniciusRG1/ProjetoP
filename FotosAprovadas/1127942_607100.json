@@ -4,7 +4,7 @@
   "shapes": [
     {
       "confidence": 0.6344,
-      "label": "AguaTonicaMineiroLata",
+      "label": "TonicaMineiroLataPadrao",
       "points": [
         [
           235.17115783691406,
@@ -18,11 +18,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {},
+      "flags": {
+        "tonica": true,
+        "Lata": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroBaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           216.0,
@@ -277,14 +280,17 @@
           300.3858337402344
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroBaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           148.88583374023438,
@@ -307,14 +313,17 @@
           286.0
         ]
       ],
-      "group_id": 1,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroBaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           313.8858337402344,
@@ -436,11 +445,14 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroBaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           435.8858337402344,
@@ -779,14 +791,17 @@
           302.3858337402344
         ]
       ],
-      "group_id": 2,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroBaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           390.9947509765625,
@@ -805,14 +820,17 @@
           246.0
         ]
       ],
-      "group_id": 2,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "MineiroBaby",
+      "label": "GuaranaMineiroGarrafaBaby",
       "points": [
         [
           376.0052490234375,
@@ -835,14 +853,17 @@
           253.88055419921875
         ]
       ],
-      "group_id": 2,
+      "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Baby": true
+      },
       "mask": null
     },
     {
-      "label": "GuaranaLataAdv",
+      "label": "GuaranaAdvLataPadrao",
       "points": [
         [
           512.8858032226562,
@@ -920,7 +941,10 @@
       "group_id": null,
       "description": "",
       "shape_type": "polygon",
-      "flags": {},
+      "flags": {
+        "guarana": true,
+        "Lata": true
+      },
       "mask": null
     }
   ],
