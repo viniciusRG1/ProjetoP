@@ -5,10 +5,10 @@ from ultralytics import YOLO
 
 
 def inferir_e_gerar_json():
-    pesos = Path(r"runs\detect\treino_garrafas-27\weights\best.pt")
+    pesos = Path(r"runs\detect\treino_garrafas-35\weights\best.pt")
 
     if not pesos.exists():
-        pesos = Path(r"runs\detect\treino_garrafas-27\weights\last.pt")
+        pesos = Path(r"runs\detect\treino_garrafas-35\weights\last.pt")
 
     modelo = YOLO(str(pesos))
 

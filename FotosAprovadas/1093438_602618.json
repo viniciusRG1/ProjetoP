@@ -3,1116 +3,649 @@
   "flags": {},
   "shapes": [
     {
-      "confidence": 0.9536,
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9583,
+      "points": [
+        [
+          205.76370239257812,
+          152.88983154296875
+        ],
+        [
+          229.30935668945312,
+          220.23822021484375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9379,
+      "points": [
+        [
+          227.91920471191406,
+          153.72476196289062
+        ],
+        [
+          249.24632263183594,
+          220.38848876953125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafaBaby",
+      "confidence": 0.93,
+      "points": [
+        [
+          248.2449951171875,
+          282.2747802734375
+        ],
+        [
+          268.3475341796875,
+          318.81817626953125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9299,
+      "points": [
+        [
+          184.22369384765625,
+          151.72439575195312
+        ],
+        [
+          207.0478515625,
+          219.70382690429688
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
       "label": "GuaranaMineiroGarrafa2L",
+      "confidence": 0.9292,
       "points": [
         [
-          253.04916381835938,
-          440.3701171875
+          252.24612426757812,
+          436.51422119140625
         ],
         [
-          283.0762634277344,
-          535.6707153320312
+          281.4090881347656,
+          536.5886840820312
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.9345,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          176.69114685058594,
-          236.78533935546875
-        ],
-        [
-          196.25523376464844,
-          271.118408203125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9336,
-      "label": "FrutaMineiroGarrafa2L",
-      "points": [
-        [
-          154.2128448486328,
-          336.871826171875
-        ],
-        [
-          183.72084045410156,
-          439.10107421875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "fruta": true,
-        "2L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9312,
       "label": "GuaranaMineiroGarrafa2L",
+      "confidence": 0.9141,
       "points": [
         [
-          194.8422088623047,
-          447.718017578125
+          194.296142578125,
+          447.67437744140625
         ],
         [
-          220.76923076923077,
-          540.2380952380952
+          227.38818359375,
+          546.9669189453125
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.927,
-      "label": "GuaranaMineiroGarrafa2L",
-      "points": [
-        [
-          225.4535675048828,
-          442.71514892578125
-        ],
-        [
-          254.9062042236328,
-          535.1416625976562
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9232,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          137.55148315429688,
-          149.29489135742188
-        ],
-        [
-          162.83731079101562,
-          216.82504272460938
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9137,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          160.33688354492188,
-          150.02362060546875
-        ],
-        [
-          187.07699584960938,
-          220.19088745117188
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9117,
-      "label": "GuaranaMineiroGarrafa2L",
-      "points": [
-        [
-          261.664794921875,
-          334.3882751464844
-        ],
-        [
-          289.6141357421875,
-          412.4030456542969
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9019,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          137.56658935546875,
-          236.81436157226562
-        ],
-        [
-          159.1673583984375,
-          271.5372009277344
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8749,
-      "label": "FrutaMineiroGarrafa2L",
-      "points": [
-        [
-          182.2950439453125,
-          340.29107666015625
-        ],
-        [
-          215.54376220703125,
-          433.94757080078125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "fruta": true,
-        "2L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8556,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          157.78421020507812,
-          237.397216796875
-        ],
-        [
-          175.99545288085938,
-          270.3478088378906
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.841,
       "label": "GuaranaMineiroGarrafa600ml",
+      "confidence": 0.912,
       "points": [
         [
-          248.52764892578125,
-          155.43777465820312
+          267.6172180175781,
+          157.76937866210938
         ],
         [
-          268.3394775390625,
-          219.31301879882812
+          292.0105285644531,
+          223.32876586914062
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "600ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.8336,
-      "label": "GuaranaZeroMineiroLataPadrao",
-      "points": [
-        [
-          255.00025939941406,
-          236.0081787109375
-        ],
-        [
-          276.064453125,
-          269.05157470703125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8334,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          195.98886108398438,
-          237.3125
-        ],
-        [
-          218.13931274414062,
-          272.4006042480469
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7964,
       "label": "GuaranaMineiroGarrafa2L",
+      "confidence": 0.9115,
       "points": [
         [
-          162.67088317871094,
-          452.791259765625
+          162.77296447753906,
+          452.71612548828125
         ],
         [
-          196.04395604395603,
-          543.9010989010989
+          196.44493103027344,
+          565.3604125976562
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7744,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          205.6141357421875,
-          153.45135498046875
-        ],
-        [
-          229.45135498046875,
-          220.4097900390625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7695,
-      "label": "GuaranaZeroMineiroLataPadrao",
-      "points": [
-        [
-          275.4815673828125,
-          236.77157592773438
-        ],
-        [
-          294.9990234375,
-          269.1913146972656
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7421,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          184.124755859375,
-          151.4271697998047
-        ],
-        [
-          207.385498046875,
-          221.54200744628906
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7412,
-      "label": "GuaranaZeroMineiroLataPadrao",
-      "points": [
-        [
-          237.50784301757812,
-          236.61419677734375
-        ],
-        [
-          256.2677307128906,
-          270.4386291503906
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.692,
       "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9105,
       "points": [
         [
-          119.1793212890625,
-          147.40249633789062
+          160.78245544433594,
+          150.55874633789062
         ],
         [
-          139.16009521484375,
-          219.00509643554688
+          186.63072204589844,
+          216.94235229492188
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.6706,
+      "label": "GuaranaMineiroGarrafa2L",
+      "confidence": 0.9065,
+      "points": [
+        [
+          225.11972045898438,
+          441.9085693359375
+        ],
+        [
+          254.22061157226562,
+          534.6968994140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
       "label": "FrutaMineiroGarrafa2L",
+      "confidence": 0.906,
       "points": [
         [
-          128.6053009033203,
-          337.60357666015625
+          181.47161865234375,
+          336.77880859375
         ],
         [
-          156.35743713378906,
-          443.08642578125
+          215.3277587890625,
+          435.5830078125
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "fruta": true,
-        "2L": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.6428,
-      "label": "GuaranaZeroMineiroGarrafa2L",
+      "label": "GuaranaMineiroGarrafaBaby",
+      "confidence": 0.9012,
       "points": [
         [
-          234.96600341796875,
-          333.144775390625
+          228.79443359375,
+          283.2831726074219
         ],
         [
-          263.1676025390625,
-          426.2886962890625
+          249.11972045898438,
+          319.0234680175781
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6059,
-      "label": "GuaranaMineiroGarrafa600ml",
-      "points": [
-        [
-          266.9923095703125,
-          158.89820861816406
-        ],
-        [
-          291.8819580078125,
-          217.9953155517578
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "guarana": true,
-        "600ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          236.8858642578125,
-          217.38580322265625
-        ],
-        [
-          229.0,
-          214.99472045898438
-        ],
-        [
-          229.0,
-          172.00523376464844
-        ],
-        [
-          230.61419677734375,
-          157.11419677734375
-        ],
-        [
-          234.00523376464844,
-          155.0
-        ],
-        [
-          239.88580322265625,
-          155.0
-        ],
-        [
-          241.99476623535156,
-          156.50523376464844
-        ],
-        [
-          247.49476623535156,
-          175.00523376464844
-        ],
-        [
-          247.38583374023438,
-          212.88583374023438
-        ],
-        [
-          244.88580322265625,
-          216.38580322265625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          131.88583374023438,
-          323.3858337402344
-        ],
-        [
-          127.00523376464844,
-          321.4947509765625
-        ],
-        [
-          126.0,
-          316.8858337402344
-        ],
-        [
-          126.11943817138672,
-          285.0
-        ],
-        [
-          131.88583374023438,
-          285.6141662597656
-        ],
-        [
-          134.9947967529297,
-          288.50518798828125
-        ],
-        [
-          140.38583374023438,
-          303.1141662597656
-        ],
-        [
-          141.38580322265625,
-          319.88580322265625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          156.88583374023438,
-          322.3858337402344
-        ],
-        [
-          141.61944580078125,
-          320.88055419921875
-        ],
-        [
-          141.0,
-          303.0
-        ],
-        [
-          142.61419677734375,
-          292.11419677734375
-        ],
-        [
-          149.11419677734375,
-          287.0
-        ],
-        [
-          158.38580322265625,
-          287.11419677734375
-        ],
-        [
-          164.38583374023438,
-          308.1141662597656
-        ],
-        [
-          165.38055419921875,
-          317.8910217285156
-        ],
-        [
-          161.88580322265625,
-          321.38580322265625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          178.88583374023438,
-          321.3858337402344
-        ],
-        [
-          169.11416625976562,
-          321.3858337402344
-        ],
-        [
-          164.61419677734375,
-          318.88580322265625
-        ],
-        [
-          164.0,
-          291.11419677734375
-        ],
-        [
-          167.11416625976562,
-          286.6246337890625
-        ],
-        [
-          168.99996948242188,
-          287.2716369628906
-        ],
-        [
-          172.11419677734375,
-          285.0
-        ],
-        [
-          178.88580322265625,
-          285.0
-        ],
-        [
-          185.38583374023438,
-          290.1141662597656
-        ],
-        [
-          185.72836303710938,
-          295.9999694824219
-        ],
-        [
-          188.38583374023438,
-          301.1141662597656
-        ],
-        [
-          188.38059997558594,
-          317.8805847167969
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          195.0,
-          321.27166748046875
-        ],
-        [
-          186.0,
-          317.9947509765625
-        ],
-        [
-          186.0,
-          306.1141662597656
-        ],
-        [
-          189.6089630126953,
-          299.11944580078125
-        ],
-        [
-          191.38580322265625,
-          298.8753356933594
-        ],
-        [
-          193.61419677734375,
-          286.11419677734375
-        ],
-        [
-          201.88580322265625,
-          286.0
-        ],
-        [
-          206.3910369873047,
-          290.1089782714844
-        ],
-        [
-          209.38583374023438,
-          297.1141662597656
-        ],
-        [
-          211.49476623535156,
-          305.0052490234375
-        ],
-        [
-          211.38580322265625,
-          317.88580322265625
-        ],
-        [
-          206.88583374023438,
-          320.3858337402344
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          224.88583374023438,
-          318.3858337402344
-        ],
-        [
-          212.11419677734375,
-          318.38580322265625
-        ],
-        [
-          209.61419677734375,
-          315.88580322265625
-        ],
-        [
-          209.0,
-          298.0
-        ],
-        [
-          211.61416625976562,
-          287.1141662597656
-        ],
-        [
-          214.11419677734375,
-          285.0
-        ],
-        [
-          220.88583374023438,
-          285.0
-        ],
-        [
-          224.38583374023438,
-          289.1141662597656
-        ],
-        [
-          228.49476623535156,
-          308.0052490234375
-        ],
-        [
-          228.38583374023438,
-          314.8858337402344
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          244.88583374023438,
-          317.3858337402344
-        ],
-        [
-          232.00523376464844,
-          317.4947509765625
-        ],
-        [
-          228.61940002441406,
-          315.8805847167969
-        ],
-        [
-          228.0,
-          302.1141662597656
-        ],
-        [
-          231.61416625976562,
-          290.1141662597656
-        ],
-        [
-          236.11416625976562,
-          285.0
-        ],
-        [
-          240.88580322265625,
-          285.0
-        ],
-        [
-          242.9947967529297,
-          286.50518798828125
-        ],
-        [
-          248.38583374023438,
-          300.1141662597656
-        ],
-        [
-          249.38580322265625,
-          314.88580322265625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaMineiroGarrafaBaby",
-      "points": [
-        [
-          263.8858337402344,
-          316.3858337402344
-        ],
-        [
-          248.61944580078125,
-          315.88055419921875
-        ],
-        [
-          248.0,
-          297.1141662597656
-        ],
-        [
-          250.6089630126953,
-          289.1089782714844
-        ],
-        [
-          255.1089324951172,
-          285.0
-        ],
-        [
-          260.99481201171875,
-          286.50518798828125
-        ],
-        [
-          267.3858337402344,
-          300.1141662597656
-        ],
-        [
-          267.38580322265625,
-          313.88580322265625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
-      "mask": null
-    },
-    {
-      "label": "GuaranaZeroMineiroGarrafaBaby",
-      "points": [
-        [
-          277.8858642578125,
-          316.38580322265625
-        ],
-        [
-          269.11419677734375,
-          315.38580322265625
-        ],
-        [
-          267.0,
-          310.9947509765625
-        ],
-        [
-          267.6141662597656,
-          294.1141662597656
-        ],
-        [
-          275.00518798828125,
-          288.0
-        ],
-        [
-          279.89105224609375,
-          288.0
-        ],
-        [
-          284.9947509765625,
-          290.5052490234375
-        ],
-        [
-          288.4947509765625,
-          307.0052490234375
-        ],
-        [
-          286.4947204589844,
-          314.9947204589844
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "Baby": true
-      },
+      "flags": {},
       "mask": null
     },
     {
       "label": "GuaranaZeroMineiroGarrafa2L",
+      "confidence": 0.894,
       "points": [
         [
-          217.8858642578125,
-          431.38580322265625
+          234.45816040039062,
+          334.53485107421875
         ],
         [
-          215.00526428222656,
-          430.4947204589844
-        ],
-        [
-          213.51046752929688,
-          426.0
-        ],
-        [
-          214.49473571777344,
-          413.00518798828125
-        ],
-        [
-          212.0,
-          388.0
-        ],
-        [
-          212.0,
-          349.0052490234375
-        ],
-        [
-          215.61940002441406,
-          338.1194152832031
-        ],
-        [
-          219.99996948242188,
-          337.0
-        ],
-        [
-          229.99476623535156,
-          348.5052490234375
-        ],
-        [
-          232.38583374023438,
-          355.1141662597656
-        ],
-        [
-          234.49476623535156,
-          383.9947509765625
-        ],
-        [
-          232.50523376464844,
-          405.0052490234375
-        ],
-        [
-          233.38059997558594,
-          425.8805847167969
-        ],
-        [
-          228.88583374023438,
-          429.3858337402344
+          263.0293884277344,
+          424.28582763671875
         ]
       ],
       "group_id": null,
       "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "guarana": true,
-        "2L": true
-      },
+      "shape_type": "rectangle",
+      "flags": {},
       "mask": null
     },
     {
-      "label": "ColaZapGarrafa2L",
+      "label": "GuaranaZeroMineiroLataPadrao",
+      "confidence": 0.8881,
       "points": [
         [
-          139.8858642578125,
-          566.3753051757812
+          274.73809814453125,
+          235.52923583984375
         ],
         [
-          136.61419677734375,
-          562.8858032226562
-        ],
-        [
-          135.50523376464844,
-          551.9947509765625
-        ],
-        [
-          134.0,
-          474.0052490234375
-        ],
-        [
-          138.00526428222656,
-          462.5052795410156
-        ],
-        [
-          142.11419677734375,
-          460.0
-        ],
-        [
-          145.99476623535156,
-          460.0
-        ],
-        [
-          149.99476623535156,
-          461.5052490234375
-        ],
-        [
-          161.38583374023438,
-          482.1141662597656
-        ],
-        [
-          164.48953247070312,
-          518.0
-        ],
-        [
-          162.38583374023438,
-          537.8858642578125
-        ],
-        [
-          160.3910369873047,
-          541.8910522460938
-        ],
-        [
-          144.61416625976562,
-          549.1141357421875
-        ],
-        [
-          143.38059997558594,
-          560.8910522460938
+          294.84112548828125,
+          269.99627685546875
         ]
       ],
       "group_id": null,
       "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "cola": true,
-        "2L": true
-      },
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaZeroMineiroLataPadrao",
+      "confidence": 0.8866,
+      "points": [
+        [
+          237.27398681640625,
+          236.4697265625
+        ],
+        [
+          255.64593505859375,
+          271.1644287109375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.8866,
+      "points": [
+        [
+          136.99276733398438,
+          149.1790771484375
+        ],
+        [
+          162.53216552734375,
+          215.9130859375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafa2L",
+      "confidence": 0.8712,
+      "points": [
+        [
+          261.4653625488281,
+          332.80743408203125
+        ],
+        [
+          289.3506164550781,
+          418.126220703125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafa600ml",
+      "confidence": 0.8695,
+      "points": [
+        [
+          248.3042449951172,
+          154.02334594726562
+        ],
+        [
+          268.88775634765625,
+          221.27243041992188
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "FrutaMineiroGarrafa2L",
+      "confidence": 0.8602,
+      "points": [
+        [
+          154.14154052734375,
+          336.5367126464844
+        ],
+        [
+          183.4234619140625,
+          439.1067810058594
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafaBaby",
+      "confidence": 0.8411,
+      "points": [
+        [
+          209.74398803710938,
+          284.02862548828125
+        ],
+        [
+          229.54751586914062,
+          319.02752685546875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafaBaby",
+      "confidence": 0.8215,
+      "points": [
+        [
+          191.77145385742188,
+          285.07769775390625
+        ],
+        [
+          210.93246459960938,
+          319.03887939453125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.8173,
+      "points": [
+        [
+          119.12694549560547,
+          148.51187133789062
+        ],
+        [
+          139.72918701171875,
+          219.29849243164062
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "FrutaMineiroGarrafa2L",
+      "confidence": 0.8155,
+      "points": [
+        [
+          129.14151000976562,
+          337.78076171875
+        ],
+        [
+          155.57693481445312,
+          444.763671875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaZeroMineiroLataPadrao",
+      "confidence": 0.8083,
+      "points": [
+        [
+          254.5963134765625,
+          235.82406616210938
+        ],
+        [
+          275.53839111328125,
+          271.1064453125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaZeroMineiroGarrafa2L",
+      "confidence": 0.7922,
+      "points": [
+        [
+          213.07498168945312,
+          336.23541259765625
+        ],
+        [
+          235.39581298828125,
+          430.0499267578125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafaBaby",
+      "confidence": 0.7867,
+      "points": [
+        [
+          164.83798217773438,
+          285.4949951171875
+        ],
+        [
+          189.88796997070312,
+          320.53125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.7844,
+      "points": [
+        [
+          157.43568420410156,
+          236.713134765625
+        ],
+        [
+          176.69664001464844,
+          272.27569580078125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "ColaAdvGarrafaMiniPet",
+      "confidence": 0.7841,
+      "points": [
+        [
+          1.4797840118408203,
+          295.8934326171875
+        ],
+        [
+          22.289173126220703,
+          359.3299560546875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.7811,
+      "points": [
+        [
+          136.7125244140625,
+          236.0963134765625
+        ],
+        [
+          158.69537353515625,
+          273.4816589355469
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroGarrafaBaby",
+      "confidence": 0.7806,
+      "points": [
+        [
+          142.11764526367188,
+          285.7799377441406
+        ],
+        [
+          165.26974487304688,
+          321.8201599121094
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.7677,
+      "points": [
+        [
+          195.76272583007812,
+          237.24050903320312
+        ],
+        [
+          218.09231567382812,
+          272.172607421875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.7238,
+      "points": [
+        [
+          123.45401000976562,
+          235.529296875
+        ],
+        [
+          138.2530517578125,
+          280.06103515625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "GuaranaMineiroLataPadrao",
+      "confidence": 0.6927,
+      "points": [
+        [
+          217.03469848632812,
+          237.1827392578125
+        ],
+        [
+          238.15573120117188,
+          272.340576171875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.6688,
+      "points": [
+        [
+          175.5413360595703,
+          236.4991455078125
+        ],
+        [
+          197.15757751464844,
+          271.4685363769531
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
       "mask": null
     }
   ],

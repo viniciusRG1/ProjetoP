@@ -3,70 +3,60 @@
   "flags": {},
   "shapes": [
     {
-      "confidence": 0.8868,
-      "label": "AguaMineiroGarrafa1.5L",
-      "points": [
-        [
-          127.25738525390625,
-          13.24365234375
-        ],
-        [
-          258.0077819824219,
-          398.003173828125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "1.5L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8618,
-      "label": "AguaMineiroGarrafa1.5L",
-      "points": [
-        [
-          240.12000042702255,
-          0.915750915750948
-        ],
-        [
-          405.5097861936241,
-          423.7024025270791
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "1.5L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7951,
       "label": "AguaGasMineiroFardoGarrafa500ml",
+      "confidence": 0.9384,
       "points": [
         [
           0.0,
-          79.61538461538464
+          108.28631591796875
         ],
         [
-          145.6776556776557,
-          362.58241758241763
+          150.34829711914062,
+          365.79730224609375
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "fardo": true,
-        "500ml": true
-      },
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa1.5L",
+      "confidence": 0.7105,
+      "points": [
+        [
+          135.40768432617188,
+          7.154296875
+        ],
+        [
+          259.4559020996094,
+          392.3945617675781
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa1.5L",
+      "confidence": 0.6801,
+      "points": [
+        [
+          245.571044921875,
+          0.619781494140625
+        ],
+        [
+          392.437255859375,
+          416.2523498535156
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
       "mask": null
     }
   ],

@@ -3,3067 +3,2416 @@
   "flags": {},
   "shapes": [
     {
-      "confidence": 0.9612,
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          470.77789306640625,
-          193.8089599609375
-        ],
-        [
-          489.61273193359375,
-          223.453857421875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9602,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          488.5452880859375,
-          194.1046142578125
-        ],
-        [
-          504.66241455078125,
-          224.59600830078125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.954,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          503.40704345703125,
-          194.4471435546875
-        ],
-        [
-          519.1012573242188,
-          222.932373046875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9427,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          132.88034057617188,
-          348.14874267578125
-        ],
-        [
-          151.34225463867188,
-          401.56353759765625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9329,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          531.813232421875,
-          194.3341827392578
-        ],
-        [
-          546.48095703125,
-          223.9914093017578
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9282,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          116.75584411621094,
-          347.6955871582031
-        ],
-        [
-          135.3216094970703,
-          402.0043640136719
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9203,
       "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9686,
       "points": [
         [
-          320.2355651855469,
-          344.292724609375
+          403.7275085449219,
+          349.7131042480469
         ],
         [
-          338.4338073730469,
-          402.78558349609375
+          421.6757507324219,
+          403.3346252441406
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.9193,
-      "label": "TonicaMineiroLataPadrao",
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9645,
       "points": [
         [
-          489.81195068359375,
-          222.8299560546875
+          386.9400939941406,
+          348.66705322265625
         ],
         [
-          505.1822509765625,
-          254.41668701171875
+          405.3702697753906,
+          403.06890869140625
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
+      "flags": {},
       "mask": null
     },
     {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9618,
+      "points": [
+        [
+          337.1932067871094,
+          345.53118896484375
+        ],
+        [
+          354.7792663574219,
+          402.4595947265625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9592,
+      "points": [
+        [
+          453.73638916015625,
+          350.0032958984375
+        ],
+        [
+          471.61553955078125,
+          404.5474853515625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.959,
+      "points": [
+        [
+          420.3240966796875,
+          349.8983154296875
+        ],
+        [
+          438.71728515625,
+          404.119873046875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9577,
+      "points": [
+        [
+          437.2489013671875,
+          350.0621643066406
+        ],
+        [
+          455.5313720703125,
+          404.2244567871094
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9569,
+      "points": [
+        [
+          469.8046875,
+          350.00189208984375
+        ],
+        [
+          488.4229736328125,
+          404.77435302734375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9557,
+      "points": [
+        [
+          320.7869873046875,
+          344.92742919921875
+        ],
+        [
+          338.32281494140625,
+          402.22052001953125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.948,
+      "points": [
+        [
+          304.47808837890625,
+          344.40264892578125
+        ],
+        [
+          321.92657470703125,
+          402.00738525390625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9471,
+      "points": [
+        [
+          353.2408447265625,
+          346.2557373046875
+        ],
+        [
+          371.393798828125,
+          402.384521484375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9464,
+      "points": [
+        [
+          287.5100402832031,
+          343.71099853515625
+        ],
+        [
+          305.9712219238281,
+          401.68780517578125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9343,
+      "points": [
+        [
+          369.594970703125,
+          346.7591857910156
+        ],
+        [
+          388.596435546875,
+          402.5730895996094
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasMineiroGarrafa500ml",
+      "confidence": 0.9335,
+      "points": [
+        [
+          486.90386962890625,
+          349.8367614746094
+        ],
+        [
+          504.72711181640625,
+          404.2855529785156
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9216,
+      "points": [
+        [
+          149.3751220703125,
+          345.9569396972656
+        ],
+        [
+          167.52142333984375,
+          400.6177673339844
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.921,
+      "points": [
+        [
+          165.39895629882812,
+          345.7040100097656
+        ],
+        [
+          184.30776977539062,
+          400.3783874511719
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9188,
+      "points": [
+        [
+          246.30917358398438,
+          345.32452392578125
+        ],
+        [
+          264.7652587890625,
+          400.19024658203125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9172,
+      "points": [
+        [
+          132.57980346679688,
+          345.947998046875
+        ],
+        [
+          151.74972534179688,
+          400.806640625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9171,
+      "points": [
+        [
+          182.23953247070312,
+          345.40472412109375
+        ],
+        [
+          200.65664672851562,
+          400.13555908203125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9162,
+      "points": [
+        [
+          115.82794189453125,
+          345.82183837890625
+        ],
+        [
+          134.66302490234375,
+          400.75360107421875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9136,
+      "points": [
+        [
+          263.17547607421875,
+          344.5350341796875
+        ],
+        [
+          283.0020751953125,
+          400.56622314453125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
       "confidence": 0.9126,
-      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
-          336.61688232421875,
-          345.7359924316406
+          100.71331787109375,
+          345.90179443359375
         ],
         [
-          354.66192626953125,
-          403.0627746582031
+          118.03193664550781,
+          400.52838134765625
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.9108,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          369.1551513671875,
-          348.8470764160156
-        ],
-        [
-          388.73583984375,
-          403.4074401855469
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.909,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          352.8716735839844,
-          347.3717956542969
-        ],
-        [
-          371.2450866699219,
-          402.9154357910156
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9071,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          304.44049072265625,
-          343.656494140625
-        ],
-        [
-          322.02288818359375,
-          402.0235595703125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.9063,
       "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9061,
       "points": [
         [
-          101.17584228515625,
-          347.304931640625
+          198.62469482421875,
+          345.01092529296875
         ],
         [
-          118.64717102050781,
-          401.344970703125
+          216.9482421875,
+          399.84454345703125
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.9,
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9055,
+      "points": [
+        [
+          214.87388610839844,
+          345.241455078125
+        ],
+        [
+          232.9745330810547,
+          400.021728515625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.9052,
+      "points": [
+        [
+          230.99339294433594,
+          345.515625
+        ],
+        [
+          248.2689971923828,
+          400.130615234375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8954,
+      "points": [
+        [
+          460.0447692871094,
+          269.255859375
+        ],
+        [
+          477.9156188964844,
+          327.91802978515625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaMineiroGarrafa500ml",
+      "confidence": 0.8932,
+      "points": [
+        [
+          85.2105712890625,
+          346.1064453125
+        ],
+        [
+          102.61550903320312,
+          400.04217529296875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
       "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8871,
       "points": [
         [
-          472.3394775390625,
-          223.9344940185547
+          412.447265625,
+          219.41600036621094
         ],
         [
-          489.78955078125,
-          254.3783416748047
+          427.064697265625,
+          252.8996124267578
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.8989,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          182.16485595703125,
-          345.74578857421875
-        ],
-        [
-          201.36666870117188,
-          401.46856689453125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8966,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          246.26483154296875,
-          346.3682861328125
-        ],
-        [
-          264.6380310058594,
-          401.3724365234375
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8952,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          214.73782348632812,
-          346.8811340332031
-        ],
-        [
-          233.280517578125,
-          400.9721374511719
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8915,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          518.0185546875,
-          194.38739013671875
-        ],
-        [
-          532.4302978515625,
-          223.0677490234375
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8782,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          287.0823669433594,
-          343.4271240234375
-        ],
-        [
-          306.3815002441406,
-          402.3980712890625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8735,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          403.4411926269531,
-          351.69207763671875
-        ],
-        [
-          422.1614685058594,
-          404.15899658203125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8719,
       "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8811,
       "points": [
         [
-          441.5753173828125,
-          265.94580078125
+          322.5568542480469,
+          278.4937744140625
         ],
         [
-          460.60809326171875,
-          327.6309814453125
+          337.9505920410156,
+          323.707275390625
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.8699,
       "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8801,
       "points": [
         [
-          130.78921508789062,
-          426.24383544921875
+          229.46998596191406,
+          270.7857666015625
         ],
         [
-          151.30929565429688,
+          247.7273406982422,
+          323.75909423828125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.878,
+      "points": [
+        [
+          441.4903564453125,
+          268.5
+        ],
+        [
+          460.1307373046875,
+          327.8206787109375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8729,
+      "points": [
+        [
+          422.57861328125,
+          266.94110107421875
+        ],
+        [
+          441.324462890625,
+          327.57025146484375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8701,
+      "points": [
+        [
+          260.36102294921875,
+          278.1065979003906
+        ],
+        [
+          275.44720458984375,
+          324.0434265136719
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8675,
+      "points": [
+        [
+          331.40374755859375,
+          420.30401611328125
+        ],
+        [
+          349.77105712890625,
+          479.03765869140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8674,
+      "points": [
+        [
+          478.5580139160156,
+          269.6044921875
+        ],
+        [
+          497.7868347167969,
+          327.667724609375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8595,
+      "points": [
+        [
+          148.58926391601562,
+          425.09295654296875
+        ],
+        [
+          165.83639526367188,
           480.0
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.8686,
-      "label": "AguaGasMineiroGarrafa500ml",
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8532,
       "points": [
         [
-          386.56024169921875,
-          350.62103271484375
+          180.49322509765625,
+          272.36407470703125
         ],
         [
-          405.75518798828125,
-          403.760009765625
+          198.68853759765625,
+          324.79864501953125
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.868,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          198.45858764648438,
-          345.0096435546875
-        ],
-        [
-          216.76528930664062,
-          401.046875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8624,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          84.44203186035156,
-          345.0372009277344
-        ],
-        [
-          103.74674987792969,
-          400.8065490722656
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8579,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          230.63363647460938,
-          346.84039306640625
-        ],
-        [
-          248.77902221679688,
-          400.97955322265625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8545,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          504.425537109375,
-          222.4571990966797
-        ],
-        [
-          519.57568359375,
-          254.1757354736328
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8488,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          421.145263671875,
-          351.40618896484375
-        ],
-        [
-          439.426025390625,
-          404.4425048828125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8455,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          545.6644287109375,
-          193.18560791015625
-        ],
-        [
-          560.7657470703125,
-          224.00494384765625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8443,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          532.5106201171875,
-          223.4044189453125
-        ],
-        [
-          547.5225830078125,
-          254.02532958984375
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.844,
       "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8531,
       "points": [
         [
-          455.5721435546875,
-          193.7743377685547
+          370.06005859375,
+          214.8444366455078
         ],
         [
-          472.181396484375,
-          221.9290313720703
+          385.0618896484375,
+          251.7644805908203
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.8255,
-      "label": "TonicaMineiroLataPadrao",
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8517,
       "points": [
         [
-          547.0502319335938,
-          222.58126831054688
+          412.2199401855469,
+          184.28921508789062
         ],
         [
-          562.4198608398438,
-          254.12228393554688
+          426.9751281738281,
+          220.12725830078125
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.8209,
-      "label": "TonicaAdvGarrafa1.5L",
-      "points": [
-        [
-          289.90533447265625,
-          183.3468017578125
-        ],
-        [
-          315.69390869140625,
-          251.49822998046875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "1.5L": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8106,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          229.82846069335938,
-          271.2554626464844
-        ],
-        [
-          248.30081176757812,
-          324.0933532714844
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8103,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          48.851417541503906,
-          269.9969482421875
-        ],
-        [
-          68.40833282470703,
-          324.170654296875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8084,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          149.11459350585938,
-          347.70404052734375
-        ],
-        [
-          167.83279418945312,
-          401.20556640625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.8004,
-      "label": "AguaMineiroGarrafa500ml",
-      "points": [
-        [
-          164.84376525878906,
-          345.10791015625
-        ],
-        [
-          185.1898651123047,
-          401.45458984375
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7935,
       "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8506,
       "points": [
         [
-          459.7742919921875,
-          266.7255554199219
+          314.991455078125,
+          420.39971923828125
         ],
         [
-          479.0794677734375,
-          327.7962951660156
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7647,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          452.922119140625,
-          349.245361328125
-        ],
-        [
-          472.2083740234375,
-          404.9676513671875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7631,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          113.93489074707031,
-          422.12322998046875
-        ],
-        [
-          134.2854461669922,
+          332.00390625,
           480.0
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7455,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          437.3377685546875,
-          350.4029541015625
-        ],
-        [
-          454.7095947265625,
-          404.7559814453125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7453,
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          404.177734375,
-          274.04022216796875
-        ],
-        [
-          423.7413330078125,
-          327.20977783203125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7448,
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          387.1683349609375,
-          278.00958251953125
-        ],
-        [
-          404.38623046875,
-          326.35296630859375
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7321,
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          423.1288146972656,
-          266.27557373046875
-        ],
-        [
-          442.0979919433594,
-          327.53680419921875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7312,
       "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8502,
       "points": [
         [
-          96.55683898925781,
-          420.476318359375
+          131.07595825195312,
+          425.6268005371094
         ],
         [
-          118.37690734863281,
+          149.89065551757812,
           480.0
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7265,
       "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8487,
       "points": [
         [
-          83.77393341064453,
-          271.5888671875
+          245.584228515625,
+          275.4727783203125
         ],
         [
-          99.77384185791016,
-          324.3536376953125
+          261.5650329589844,
+          324.45880126953125
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7197,
-      "label": "TonicaMineiroLataPadrao",
-      "points": [
-        [
-          518.7791748046875,
-          222.53955078125
-        ],
-        [
-          533.3704833984375,
-          254.04541015625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.7175,
       "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8478,
       "points": [
         [
-          290.48968505859375,
-          278.0494384765625
+          307.66571044921875,
+          278.1220703125
         ],
         [
-          307.23138427734375,
-          323.6292724609375
+          322.89837646484375,
+          323.6365966796875
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7136,
-      "label": "AguaMineiroGarrafa500ml",
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8474,
       "points": [
         [
-          262.6597595214844,
-          343.67059326171875
+          354.91400146484375,
+          214.2532958984375
         ],
         [
-          283.8240051269531,
-          401.39923095703125
+          369.5875244140625,
+          251.80859375
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7131,
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8461,
+      "points": [
+        [
+          484.111572265625,
+          421.5599060058594
+        ],
+        [
+          502.4013671875,
+          480.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8444,
+      "points": [
+        [
+          529.510498046875,
+          271.64959716796875
+        ],
+        [
+          548.802001953125,
+          326.23016357421875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8418,
+      "points": [
+        [
+          398.27252197265625,
+          218.5654296875
+        ],
+        [
+          412.75115966796875,
+          252.549560546875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
       "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8418,
       "points": [
         [
-          163.44015502929688,
-          193.73326110839844
+          147.2037353515625,
+          197.31167602539062
         ],
         [
-          183.18173217773438,
-          250.23182678222656
+          165.148193359375,
+          249.62081909179688
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.7127,
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8402,
+      "points": [
+        [
+          426.7776794433594,
+          219.87384033203125
+        ],
+        [
+          441.1906433105469,
+          253.15692138671875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
       "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8401,
       "points": [
         [
-          94.45233154296875,
-          187.18142700195312
+          132.27850341796875,
+          196.17160034179688
         ],
         [
-          115.25822448730469,
-          249.21334838867188
+          148.40496826171875,
+          249.73056030273438
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8368,
+      "points": [
+        [
+          402.76361083984375,
+          421.7210693359375
+        ],
+        [
+          421.9129638671875,
+          479.82080078125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8356,
+      "points": [
+        [
+          349.46710205078125,
+          420.01019287109375
+        ],
+        [
+          367.62420654296875,
+          479.4732666015625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8333,
+      "points": [
+        [
+          213.86642456054688,
+          271.54986572265625
+        ],
+        [
+          231.56039428710938,
+          324.33465576171875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.8308,
+      "points": [
+        [
+          384.455078125,
+          215.3187255859375
+        ],
+        [
+          398.723388671875,
+          252.24453735351562
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.8261,
+      "points": [
+        [
+          531.4900512695312,
+          194.12838745117188
+        ],
+        [
+          546.2426147460938,
+          223.80801391601562
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8237,
+      "points": [
+        [
+          436.94921875,
+          421.742919921875
+        ],
+        [
+          456.32666015625,
+          480.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8211,
+      "points": [
+        [
+          404.29510498046875,
+          267.11651611328125
+        ],
+        [
+          422.64923095703125,
+          326.69171142578125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.8179,
+      "points": [
+        [
+          518.9064331054688,
+          222.9973602294922
+        ],
+        [
+          533.3142700195312,
+          253.72181701660156
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8163,
+      "points": [
+        [
+          455.33636474609375,
+          422.2900695800781
+        ],
+        [
+          471.42938232421875,
+          479.8010559082031
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8134,
+      "points": [
+        [
+          420.6233825683594,
+          422.8067321777344
+        ],
+        [
+          437.9363098144531,
+          479.6674499511719
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8092,
+      "points": [
+        [
+          230.76190185546875,
+          425.2745361328125
+        ],
+        [
+          249.4052734375,
+          479.884033203125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.8091,
+      "points": [
+        [
+          532.859375,
+          223.5498809814453
+        ],
+        [
+          547.29931640625,
+          253.7709197998047
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8088,
+      "points": [
+        [
+          59.66471862792969,
+          191.13848876953125
+        ],
+        [
+          77.15168762207031,
+          249.456787109375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8077,
+      "points": [
+        [
+          163.27474975585938,
+          272.0447082519531
+        ],
+        [
+          181.88540649414062,
+          324.0577087402344
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.8073,
+      "points": [
+        [
+          551.02197265625,
+          423.37847900390625
+        ],
+        [
+          569.28466796875,
+          479.21856689453125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8043,
+      "points": [
+        [
+          49.496055603027344,
+          270.0057678222656
+        ],
+        [
+          68.2181167602539,
+          324.0744934082031
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8034,
+      "points": [
+        [
+          96.41114807128906,
+          188.98519897460938
+        ],
+        [
+          115.55506896972656,
+          249.85543823242188
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.8027,
+      "points": [
+        [
+          97.2772445678711,
+          270.8939514160156
+        ],
+        [
+          115.4506607055664,
+          324.0854797363281
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.8016,
+      "points": [
+        [
+          547.0111083984375,
+          223.35255432128906
+        ],
+        [
+          561.6141357421875,
+          253.6840362548828
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7986,
+      "points": [
+        [
+          383.6417236328125,
+          421.6455078125
+        ],
+        [
+          403.6485595703125,
+          480.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7977,
+      "points": [
+        [
+          501.64208984375,
+          422.7564697265625
+        ],
+        [
+          521.1416015625,
+          479.97119140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7955,
+      "points": [
+        [
+          290.4781494140625,
+          277.466796875
+        ],
+        [
+          307.2503662109375,
+          323.9615478515625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7943,
+      "points": [
+        [
+          366.4143371582031,
+          420.6418762207031
+        ],
+        [
+          384.1023864746094,
+          479.8055725097656
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.794,
+      "points": [
+        [
+          545.3884887695312,
+          193.83372497558594
+        ],
+        [
+          560.1199340820312,
+          223.9265899658203
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7928,
+      "points": [
+        [
+          197.03521728515625,
+          272.3948974609375
+        ],
+        [
+          215.4713134765625,
+          324.99462890625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7921,
+      "points": [
+        [
+          441.13116455078125,
+          220.36248779296875
+        ],
+        [
+          455.76385498046875,
+          253.46926879882812
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7882,
+      "points": [
+        [
+          282.4761047363281,
+          419.9208984375
+        ],
+        [
+          299.9005432128906,
+          479.5301513671875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7864,
+      "points": [
+        [
+          534.2733154296875,
+          424.22442626953125
+        ],
+        [
+          552.2686767578125,
+          479.62652587890625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7859,
+      "points": [
+        [
+          274.61431884765625,
+          278.51123046875
+        ],
+        [
+          290.96063232421875,
+          323.87799072265625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7852,
+      "points": [
+        [
+          98.57666015625,
+          422.40185546875
+        ],
+        [
+          116.86686706542969,
+          480.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.781,
+      "points": [
+        [
+          503.268798828125,
+          268.8417053222656
+        ],
+        [
+          520.373046875,
+          323.7837219238281
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7795,
+      "points": [
+        [
+          299.0257568359375,
+          419.68304443359375
+        ],
+        [
+          316.022705078125,
+          480.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7794,
+      "points": [
+        [
+          114.64720153808594,
+          422.85272216796875
+        ],
+        [
+          132.8286895751953,
+          480.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7791,
+      "points": [
+        [
+          76.2776107788086,
+          188.14019775390625
+        ],
+        [
+          96.91919708251953,
+          249.41864013671875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7787,
+      "points": [
+        [
+          84.14714050292969,
+          270.9747314453125
+        ],
+        [
+          99.53829956054688,
+          323.8966064453125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7775,
+      "points": [
+        [
+          354.83074951171875,
+          180.859375
+        ],
+        [
+          370.2364501953125,
+          214.9072265625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7763,
+      "points": [
+        [
+          455.7634582519531,
+          222.4154052734375
+        ],
+        [
+          472.2546081542969,
+          253.538818359375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7735,
+      "points": [
+        [
+          470.0650634765625,
+          421.90167236328125
+        ],
+        [
+          485.20758056640625,
+          479.58782958984375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7717,
+      "points": [
+        [
+          163.49252319335938,
+          197.32986450195312
+        ],
+        [
+          182.70846557617188,
+          249.57485961914062
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.771,
+      "points": [
+        [
+          114.14436340332031,
+          192.16845703125
+        ],
+        [
+          133.4879913330078,
+          249.9859619140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7706,
+      "points": [
+        [
+          148.18728637695312,
+          271.86181640625
+        ],
+        [
+          165.14260864257812,
+          324.821533203125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7635,
+      "points": [
+        [
+          33.038673400878906,
+          268.5467529296875
+        ],
+        [
+          51.51073455810547,
+          323.534912109375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7604,
+      "points": [
+        [
+          536.541015625,
+          354.52008056640625
+        ],
+        [
+          555.323486328125,
+          404.18939208984375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7529,
+      "points": [
+        [
+          164.30438232421875,
+          424.1646728515625
+        ],
+        [
+          182.38671875,
+          479.8062744140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7523,
+      "points": [
+        [
+          520.6306762695312,
+          350.33831787109375
+        ],
+        [
+          537.9266967773438,
+          403.96173095703125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.7514,
+      "points": [
+        [
+          518.1283569335938,
+          194.46725463867188
+        ],
+        [
+          532.7831420898438,
+          223.58065795898438
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7509,
+      "points": [
+        [
+          39.242584228515625,
+          347.5477294921875
+        ],
+        [
+          55.677215576171875,
+          398.19073486328125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7472,
+      "points": [
+        [
+          426.81231689453125,
+          184.38919067382812
+        ],
+        [
+          441.06634521484375,
+          220.04916381835938
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.743,
+      "points": [
+        [
+          502.9647216796875,
+          349.305908203125
+        ],
+        [
+          522.311279296875,
+          404.103271484375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7416,
+      "points": [
+        [
+          440.77032470703125,
+          184.13995361328125
+        ],
+        [
+          455.56732177734375,
+          220.28472900390625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7366,
+      "points": [
+        [
+          337.771728515625,
+          278.7279052734375
+        ],
+        [
+          352.28875732421875,
+          324.0736083984375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7339,
+      "points": [
+        [
+          247.98263549804688,
+          422.9196472167969
+        ],
+        [
+          267.2084655761719,
+          479.7053527832031
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.731,
+      "points": [
+        [
+          503.498779296875,
+          194.4619140625
+        ],
+        [
+          518.7533569335938,
+          223.55718994140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7263,
+      "points": [
+        [
+          519.6851806640625,
+          422.9205322265625
+        ],
+        [
+          535.4921875,
+          479.3905029296875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7235,
+      "points": [
+        [
+          65.9856185913086,
+          270.12872314453125
+        ],
+        [
+          85.69915008544922,
+          324.19256591796875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7193,
+      "points": [
+        [
+          370.54791259765625,
+          181.52090454101562
+        ],
+        [
+          385.21075439453125,
+          215.27069091796875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7118,
+      "points": [
+        [
+          553.215087890625,
+          355.14996337890625
+        ],
+        [
+          569.96875,
+          403.93505859375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.7076,
+      "points": [
+        [
+          113.20645141601562,
+          271.06195068359375
+        ],
+        [
+          132.62855529785156,
+          324.85931396484375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.7062,
+      "points": [
+        [
+          567.703125,
+          421.84527587890625
+        ],
+        [
+          586.799072265625,
+          479.05364990234375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.7025,
+      "points": [
+        [
+          504.46783447265625,
+          223.04666137695312
+        ],
+        [
+          519.2081909179688,
+          253.51376342773438
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.7022,
+      "points": [
+        [
+          455.443115234375,
+          194.0777587890625
+        ],
+        [
+          472.12860107421875,
+          221.1800537109375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
       "confidence": 0.6948,
-      "label": "AguaGasMineiroGarrafa500ml",
       "points": [
         [
-          470.0184631347656,
-          348.4383544921875
+          471.7877197265625,
+          223.3421173095703
         ],
         [
-          487.9751892089844,
-          406.074462890625
+          488.913818359375,
+          253.73878479003906
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.6886,
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.6941,
+      "points": [
+        [
+          398.83062744140625,
+          183.11166381835938
+        ],
+        [
+          412.82916259765625,
+          219.49844360351562
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.6927,
+      "points": [
+        [
+          488.68121337890625,
+          194.07489013671875
+        ],
+        [
+          504.30572509765625,
+          224.15087890625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6858,
+      "points": [
+        [
+          233.61221313476562,
+          194.12933349609375
+        ],
+        [
+          253.59548950195312,
+          249.47381591796875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6841,
+      "points": [
+        [
+          213.59783935546875,
+          425.54071044921875
+        ],
+        [
+          232.418212890625,
+          479.9979248046875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6816,
+      "points": [
+        [
+          53.49909973144531,
+          348.2821350097656
+        ],
+        [
+          71.25492858886719,
+          398.7129821777344
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaMineiroLataPadrao",
+      "confidence": 0.652,
+      "points": [
+        [
+          489.4649353027344,
+          223.27952575683594
+        ],
+        [
+          504.8960266113281,
+          253.38160705566406
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6476,
+      "points": [
+        [
+          180.34335327148438,
+          194.45269775390625
+        ],
+        [
+          199.56088256835938,
+          248.98004150390625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.647,
+      "points": [
+        [
+          567.8211669921875,
+          354.4898681640625
+        ],
+        [
+          587.63134765625,
+          403.810302734375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6376,
+      "points": [
+        [
+          130.73374938964844,
+          271.4584045410156
+        ],
+        [
+          150.50999450683594,
+          325.4315490722656
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.6229,
+      "points": [
+        [
+          471.00958251953125,
+          194.5814971923828
+        ],
+        [
+          489.17633056640625,
+          223.3040313720703
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6179,
+      "points": [
+        [
+          198.03955078125,
+          193.84963989257812
+        ],
+        [
+          218.4029541015625,
+          249.35812377929688
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6161,
+      "points": [
+        [
+          69.97679138183594,
+          347.4779052734375
+        ],
+        [
+          86.50650024414062,
+          399.23626708984375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TonicaAdvLataPadrao",
+      "confidence": 0.6161,
+      "points": [
+        [
+          384.574462890625,
+          181.36138916015625
+        ],
+        [
+          398.761962890625,
+          215.62213134765625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6057,
+      "points": [
+        [
+          215.86505126953125,
+          194.34072875976562
+        ],
+        [
+          232.30978393554688,
+          249.52102661132812
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
       "label": "AguaGasAdvGarrafa500ml",
+      "confidence": 0.6031,
       "points": [
         [
-          307.41644287109375,
-          278.2674560546875
+          578.93505859375,
+          273.9468994140625
         ],
         [
-          322.54644775390625,
-          323.343017578125
+          596.1715087890625,
+          327.670654296875
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     },
     {
-      "confidence": 0.6822,
       "label": "AguaAdvGarrafa500ml",
+      "confidence": 0.6021,
       "points": [
         [
-          535.7765502929688,
-          354.8992614746094
+          180.41116333007812,
+          423.31939697265625
         ],
         [
-          554.9219360351562,
-          404.1615905761719
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6793,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          147.38360595703125,
-          424.4169921875
-        ],
-        [
-          166.82281494140625,
+          198.68844604492188,
           480.0
         ]
       ],
       "group_id": null,
       "description": "",
       "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.67,
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          377.671630859375,
-          348.47760009765625
-        ],
-        [
-          397.9959716796875,
-          403.43121337890625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6534,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          214.70262145996094,
-          271.27117919921875
-        ],
-        [
-          231.5030975341797,
-          324.614013671875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6444,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          111.53379821777344,
-          271.66650390625
-        ],
-        [
-          132.45155334472656,
-          325.8701171875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6402,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          96.97308349609375,
-          272.14398193359375
-        ],
-        [
-          115.95829772949219,
-          324.98150634765625
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6392,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          233.67605590820312,
-          189.31533813476562
-        ],
-        [
-          253.32870483398438,
-          249.79202270507812
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6249,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          113.99272155761719,
-          189.80465698242188
-        ],
-        [
-          133.8974151611328,
-          249.33233642578125
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "confidence": 0.6187,
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          269.08180300500834,
-          208.68113522537564
-        ],
-        [
-          281.2270202636719,
-          250.55389404296875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          78.7646076794658,
-          186.97829716193658
-        ],
-        [
-          95.45909849749583,
-          250.41736227045075
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          60.40066777963273,
-          187.81302170283806
-        ],
-        [
-          77.92988313856429,
-          246.24373956594326
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          41.20200333889818,
-          186.14357262103508
-        ],
-        [
-          59.56594323873122,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          135.52587646076796,
-          193.6560934891486
-        ],
-        [
-          148.88146911519198,
-          247.07846410684476
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          148.88146911519198,
-          192.82136894824708
-        ],
-        [
-          163.07178631051755,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          183.9398998330551,
-          193.6560934891486
-        ],
-        [
-          200.63439065108514,
-          249.58263772954925
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          200.63439065108514,
-          195.3255425709516
-        ],
-        [
-          215.65943238731222,
-          252.08681135225376
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          213.9899833055092,
-          194.4908180300501
-        ],
-        [
-          231.51919866444075,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          33.68948247078464,
-          265.4424040066778
-        ],
-        [
-          45.375626043405674,
-          322.20367278798
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          70.41736227045075,
-          270.45075125208683
-        ],
-        [
-          83.7729549248748,
-          325.542570951586
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          132.18697829716194,
-          272.12020033388984
-        ],
-        [
-          148.88146911519198,
-          324.7078464106845
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvGarrafa1.5L",
-      "points": [
-        [
-          314.99165275459103,
-          186.97829716193658
-        ],
-        [
-          337.5292153589316,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "1.5L": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          340.03338898163605,
-          214.52420701168614
-        ],
-        [
-          355.89315525876464,
-          247.91318864774627
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          355.89315525876464,
-          184.47412353923207
-        ],
-        [
-          370.08347245409016,
-          213.68948247078464
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          373.4223706176962,
-          178.63105175292154
-        ],
-        [
-          387.61268781302175,
-          213.68948247078464
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          384.27378964941573,
-          181.13522537562605
-        ],
-        [
-          399.29883138564276,
-          215.35893155258765
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          385.10851419031724,
-          214.52420701168614
-        ],
-        [
-          398.46410684474125,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          371.75292153589317,
-          213.68948247078464
-        ],
-        [
-          383.4390651085142,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          355.89315525876464,
-          212.85475792988314
-        ],
-        [
-          370.91819699499166,
-          248.74791318864774
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          399.29883138564276,
-          183.63939899833056
-        ],
-        [
-          411.8196994991653,
-          219.53255425709517
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          413.48914858096833,
-          185.30884808013357
-        ],
-        [
-          426.8447412353923,
-          219.53255425709517
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          426.8447412353923,
-          186.14357262103508
-        ],
-        [
-          441.8697829716194,
-          220.36727879799668
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          441.0350584307179,
-          186.14357262103508
-        ],
-        [
-          454.3906510851419,
-          222.03672787979968
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          441.8697829716194,
-          218.69782971619367
-        ],
-        [
-          456.89482470784645,
-          253.75626043405677
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          428.5141903171953,
-          219.53255425709517
-        ],
-        [
-          440.20033388981636,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          413.48914858096833,
-          220.36727879799668
-        ],
-        [
-          426.8447412353923,
-          252.92153589315527
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          399.29883138564276,
-          218.69782971619367
-        ],
-        [
-          417.6627712854758,
-          251.25208681135226
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "TonicaAdvLataPadrao",
-      "points": [
-        [
-          469.88580322265625,
-          253.38580322265625
-        ],
-        [
-          459.0052490234375,
-          253.49476623535156
-        ],
-        [
-          455.6194152832031,
-          251.88059997558594
-        ],
-        [
-          455.0,
-          229.00523376464844
-        ],
-        [
-          457.11419677734375,
-          223.0
-        ],
-        [
-          471.38055419921875,
-          223.11944580078125
-        ],
-        [
-          472.4947509765625,
-          245.99476623535156
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "polygon",
-      "flags": {
-        "tonica": true,
-        "Lata": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          149.71619365609348,
-          269.6160267111853
-        ],
-        [
-          163.90651085141906,
-          325.542570951586
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          163.90651085141906,
-          267.9465776293823
-        ],
-        [
-          181.4357262103506,
-          326.3772954924875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          179.76627712854759,
-          270.45075125208683
-        ],
-        [
-          198.96494156928213,
-          331.3856427378965
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          199.79966611018364,
-          272.12020033388984
-        ],
-        [
-          212.3205342237062,
-          324.7078464106845
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          70.41736227045075,
-          348.0801335559266
-        ],
-        [
-          84.6076794657763,
-          398.99833055091824
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          55.3923205342237,
-          346.41068447412357
-        ],
-        [
-          72.08681135225376,
-          399.8330550918197
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          37.86310517529216,
-          345.57595993322207
-        ],
-        [
-          51.218697829716206,
-          399.8330550918197
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          522.0033388981635,
-          347.2454090150251
-        ],
-        [
-          538.6978297161936,
-          404.8414023372287
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          505.3088480801336,
-          350.5843071786311
-        ],
-        [
-          522.8380634390651,
-          400.6677796327212
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          557.8964941569282,
-          353.08848080133555
-        ],
-        [
-          570.4173622704507,
-          404.0066777963272
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          571.2520868113522,
-          352.25375626043405
-        ],
-        [
-          586.2771285475794,
-          402.3372287145242
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasMineiroGarrafa500ml",
-      "points": [
-        [
-          488.6143572621035,
-          349.7495826377296
-        ],
-        [
-          506.9782971619366,
-          402.3372287145242
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          480.26711185308847,
-          262.1035058430718
-        ],
-        [
-          496.1268781302171,
-          327.21202003338897
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          502.80467445742903,
-          268.7813021702838
-        ],
-        [
-          521.1686143572622,
-          322.20367278798
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          530.3505843071787,
-          272.12020033388984
-        ],
-        [
-          548.7145242070117,
-          328.04674457429047
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          548.7145242070117,
-          271.28547579298834
-        ],
-        [
-          562.0701168614357,
-          332.220367278798
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          580.4340567612687,
-          273.78964941569285
-        ],
-        [
-          596.2938230383972,
-          324.7078464106845
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          565.4090150250418,
-          271.28547579298834
-        ],
-        [
-          580.4340567612687,
-          326.3772954924875
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          324.1736227045075,
-          279.6327212020033
-        ],
-        [
-          339.1986644407346,
-          323.873121869783
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          340.03338898163605,
-          278.7979966611018
-        ],
-        [
-          353.3889816360601,
-          325.542570951586
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          353.3889816360601,
-          289.6494156928214
-        ],
-        [
-          366.74457429048414,
-          325.542570951586
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          371.75292153589317,
-          291.3188647746244
-        ],
-        [
-          385.94323873121874,
-          328.881469115192
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          582.9382303839734,
-          420.7011686143573
-        ],
-        [
-          601.3021702838064,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          568.7479131886478,
-          424.04006677796326
-        ],
-        [
-          584.6076794657763,
-          475.7929883138564
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          551.2186978297161,
-          424.87479131886477
-        ],
-        [
-          570.4173622704507,
-          476.62771285475793
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          536.1936560934892,
-          425.70951585976627
-        ],
-        [
-          549.5492487479132,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          519.4991652754591,
-          423.2053422370618
-        ],
-        [
-          536.1936560934892,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          503.6393989983306,
-          422.3706176961603
-        ],
-        [
-          519.4991652754591,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          483.6060100166945,
-          418.1969949916528
-        ],
-        [
-          504.47412353923204,
-          476.62771285475793
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          469.41569282136896,
-          420.7011686143573
-        ],
-        [
-          484.44073455759604,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          456.0601001669449,
-          421.5358931552588
-        ],
-        [
-          471.085141903172,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          438.53088480801335,
-          424.87479131886477
-        ],
-        [
-          456.0601001669449,
-          476.62771285475793
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          421.8363939899834,
-          423.2053422370618
-        ],
-        [
-          438.53088480801335,
-          478.29716193656094
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          402.6377295492488,
-          423.2053422370618
-        ],
-        [
-          421.8363939899834,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          385.10851419031724,
-          419.8664440734558
-        ],
-        [
-          403.4724540901503,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          368.41402337228715,
-          419.8664440734558
-        ],
-        [
-          386.77796327212025,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          351.7195325542571,
-          419.8664440734558
-        ],
-        [
-          367.57929883138564,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          331.68614357262106,
-          421.5358931552588
-        ],
-        [
-          350.0500834724541,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          314.1569282136895,
-          421.5358931552588
-        ],
-        [
-          333.3555926544241,
-          476.62771285475793
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          299.96661101836395,
-          418.1969949916528
-        ],
-        [
-          315.8263772954925,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          284.1068447412354,
-          411.51919866444075
-        ],
-        [
-          301.63606010016696,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          66.24373956594326,
-          427.3789649415693
-        ],
-        [
-          82.93823038397329,
-          475.7929883138564
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          52.05342237061771,
-          424.04006677796326
-        ],
-        [
-          63.739565943238745,
-          477.46243739565944
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaGasAdvGarrafa500ml",
-      "points": [
-        [
-          33.68948247078464,
-          423.2053422370618
-        ],
-        [
-          49.5492487479132,
-          474.9582637729549
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          266.5776293823039,
-          424.87479131886477
-        ],
-        [
-          282.4373956594324,
-          475.7929883138564
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          249.0484140233723,
-          420.7011686143573
-        ],
-        [
-          268.24707846410683,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          233.18864774624376,
-          422.3706176961603
-        ],
-        [
-          249.8831385642738,
-          476.62771285475793
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          215.65943238731222,
-          426.5442404006678
-        ],
-        [
-          233.18864774624376,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          198.13021702838063,
-          423.2053422370618
-        ],
-        [
-          214.82470784641072,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          180.6010016694491,
-          424.04006677796326
-        ],
-        [
-          199.79966611018364,
-          479.13188647746244
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          167.24540901502507,
-          419.8664440734558
-        ],
-        [
-          180.6010016694491,
-          478.29716193656094
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
-      "mask": null
-    },
-    {
-      "label": "AguaAdvGarrafa500ml",
-      "points": [
-        [
-          83.7729549248748,
-          424.87479131886477
-        ],
-        [
-          98.79799666110185,
-          474.9582637729549
-        ]
-      ],
-      "group_id": null,
-      "description": "",
-      "shape_type": "rectangle",
-      "flags": {
-        "agua": true,
-        "500ml": true
-      },
+      "flags": {},
       "mask": null
     }
   ],
