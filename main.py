@@ -22,7 +22,7 @@ caminhoYaml = Path(r"C:\Users\vinic\PycharmProjects\ModeloProduto\dataset_yolo\d
 
 
 def treinar(caminhoYaml):
-    modelo = YOLO("yolo11n.pt")
+    modelo = YOLO("yolo11s.pt")
     modelo.train(
         data=str(caminhoYaml),
         epochs=600,
@@ -37,7 +37,10 @@ def treinar(caminhoYaml):
         device=0,
         val=True,
         plots=False,
-        optimizer="AdamW",
+        optimizer="SGD",
+        momentum=0.9
+
+        ,
         lr0=0.001,
     )
 
